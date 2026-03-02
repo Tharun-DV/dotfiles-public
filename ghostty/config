@@ -1,0 +1,37 @@
+font-family = JetBrainsMono Nerd Font
+font-size=16
+
+adjust-cell-height = 3%
+
+theme = Monokai Pro
+
+shell-integration-features = no-cursor,sudo,no-title
+
+
+window-padding-x = 0,0
+window-padding-balance = true
+window-save-state = always
+
+#macos-titlebar-style=transparent
+macos-titlebar-style = hidden
+
+background-image=bg-blurred-darker.png
+background-image-fit=cover
+#background-opacity = 0.8
+#background-blur = 1
+
+macos-option-as-alt=true
+
+keybind = ctrl+shift+r=reload_config
+
+keybind = ctrl+shift+left=new_split:left
+keybind = ctrl+shift+right=new_split:right
+keybind = ctrl+shift+up=new_split:up
+keybind = ctrl+shift+down=new_split:down
+
+keybind = option+shift+left=goto_split:left
+keybind = option+shift+right=goto_split:right
+keybind = option+shift+up=goto_split:up
+keybind = option+shift+down=goto_split:down
+
+copy-on-select = clipboard
